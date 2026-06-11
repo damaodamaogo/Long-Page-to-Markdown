@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>保存为 Markdown</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>长网页转 Markdown</h1>
+
+      <label class="field">
+        <span>提取范围</span>
+        <select id="mode">
+          <option value="smart">智能正文（推荐）</option>
+          <option value="full">整个页面</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>最长滚动时间</span>
+        <select id="maxMinutes">
+          <option value="3">3 分钟</option>
+          <option value="10" selected>10 分钟</option>
+          <option value="30">30 分钟</option>
+        </select>
+      </label>
+
+      <label class="check">
+        <input id="downloadImages" type="checkbox" checked>
+        <span>下载图片到本地资源文件夹</span>
+      </label>
+
+      <label class="check">
+        <input id="expandContent" type="checkbox" checked>
+        <span>尝试点击“展开全文 / 加载更多”</span>
+      </label>
+
+      <button id="saveButton">自动滚动并保存</button>
+      <button id="stopButton" class="secondary" disabled>停止滚动</button>
+
+      <div id="status" class="status">打开目标网页后点击保存。</div>
+      <div class="progress"><div id="progressBar"></div></div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

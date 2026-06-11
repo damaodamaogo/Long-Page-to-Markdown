@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "长网页完整保存为 Markdown",
+  "version": "1.1.0",
+  "description": "自动滚动加载长网页，并将正文和图片保存为 Markdown。",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_title": "保存网页为 Markdown",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
